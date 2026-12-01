@@ -1,18 +1,722 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta
+            name="description"
+            content="Test your CSS gradient text skills. Explore background clipping, transparent text, gradient colors and CSS text effects."
+        />
 
-<body>
-    start
+        <meta name="theme-color" content="#0b0915" />
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <title>Skills Check 018 — Gradient Text</title>
 
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <!-- =====================================
+            BACKGROUND DECORATION
+        ====================================== -->
+
+        <div class="ambient ambient-one" aria-hidden="true"></div>
+        <div class="ambient ambient-two" aria-hidden="true"></div>
+        <div class="ambient ambient-three" aria-hidden="true"></div>
+
+        <div class="background-grid" aria-hidden="true"></div>
+
+        <!-- =====================================
+            HEADER
+        ====================================== -->
+
+        <header class="site-header">
+            <a href="#top" class="brand" aria-label="Spectra home">
+                <span class="brand-mark">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span class="brand-text">
+                    SPECTRA
+                    <small>CSS KNOWLEDGE LAB</small>
+                </span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="#about">Overview</a>
+                <a href="#topics">Topics</a>
+                <a href="#quiz">Skill check</a>
+            </nav>
+
+            <div class="header-right">
+                <span class="lesson-number">CSS / 018</span>
+
+                <button
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="mobile-nav"
+                >
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- =====================================
+            MOBILE NAVIGATION
+        ====================================== -->
+
+        <nav class="mobile-nav" id="mobile-nav" hidden>
+            <a href="#about">Overview</a>
+            <a href="#topics">Topics</a>
+            <a href="#quiz">Start skill check</a>
+        </nav>
+
+        <!-- =====================================
+            MAIN
+        ====================================== -->
+
+        <main id="top">
+            <!-- =================================
+                HERO
+            ================================== -->
+
+            <section class="hero section" id="about">
+                <div class="hero-content">
+                    <div class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        CSS KNOWLEDGE TEST
+                        <span class="eyebrow-line"></span>
+                        018 / 1000
+                    </div>
+
+                    <h1>
+                        Text becomes
+                        <span class="gradient-heading">spectrum.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Give ordinary typography a colorful transformation.
+                        Explore gradient backgrounds, text clipping, transparent
+                        fills and the CSS techniques behind gradient text.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#quiz" class="button button-primary">
+                            Start challenge
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <div class="hero-meta">
+                            <span>20 QUESTIONS</span>
+                            <span class="meta-divider"></span>
+                            <span>CSS FUNDAMENTALS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HERO ART -->
+
+                <div class="hero-art" aria-label="Gradient typography artwork">
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+
+                    <div class="art-glow glow-one"></div>
+                    <div class="art-glow glow-two"></div>
+
+                    <div class="art-card">
+                        <div class="art-card-top">
+                            <span class="art-label">LIVE RENDER</span>
+                            <span class="art-status"> <i></i> ACTIVE </span>
+                        </div>
+
+                        <div class="art-typography">SPECTRUM</div>
+
+                        <div class="art-card-bottom">
+                            <span>BACKGROUND CLIP</span>
+                            <span>018 / CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="art-floating-tag tag-one">
+                        <span>01</span>
+                        LINEAR GRADIENT
+                    </div>
+
+                    <div class="art-floating-tag tag-two">
+                        <span>02</span>
+                        TEXT FILL
+                    </div>
+
+                    <div class="art-cross cross-one"></div>
+                    <div class="art-cross cross-two"></div>
+                </div>
+            </section>
+
+            <!-- =================================
+                INTRODUCTION
+            ================================== -->
+
+            <section class="intro-section section">
+                <div class="section-index">
+                    <span>01</span>
+                    <span class="index-line"></span>
+                    THE CONCEPT
+                </div>
+
+                <div class="intro-content">
+                    <h2>
+                        A gradient is not a text color.
+                        <span>It's a background revealed through letters.</span>
+                    </h2>
+
+                    <p>
+                        Gradient text works by placing a gradient behind the
+                        text, clipping that background to the shape of the
+                        characters and making the actual text fill transparent.
+                    </p>
+                </div>
+            </section>
+
+            <!-- =================================
+                TOPICS
+            ================================== -->
+
+            <section class="topics-section section" id="topics">
+                <div class="section-heading">
+                    <div>
+                        <div class="section-index">
+                            <span>02</span>
+                            <span class="index-line"></span>
+                            WHAT YOU WILL LEARN
+                        </div>
+
+                        <h2>Know your <span>CSS tools.</span></h2>
+                    </div>
+
+                    <p>
+                        Four essential concepts behind modern gradient
+                        typography.
+                    </p>
+                </div>
+
+                <div class="topic-grid">
+                    <!-- TOPIC 01 -->
+
+                    <article class="topic-card topic-card-one">
+                        <div class="topic-card-top">
+                            <span class="topic-number">01</span>
+                            <span class="topic-icon">↗</span>
+                        </div>
+
+                        <div class="topic-visual visual-gradient">
+                            <span>COLOR</span>
+                        </div>
+
+                        <h3>Background Image</h3>
+
+                        <p>
+                            Understand how linear-gradient() creates a
+                            background with multiple color stops.
+                        </p>
+
+                        <code>background-image</code>
+                    </article>
+
+                    <!-- TOPIC 02 -->
+
+                    <article class="topic-card topic-card-two">
+                        <div class="topic-card-top">
+                            <span class="topic-number">02</span>
+                            <span class="topic-icon">◈</span>
+                        </div>
+
+                        <div class="topic-visual visual-clip">
+                            <span>CLIP</span>
+                        </div>
+
+                        <h3>Background Clip</h3>
+
+                        <p>
+                            Discover how background-clip controls the area where
+                            a background is painted.
+                        </p>
+
+                        <code>background-clip: text</code>
+                    </article>
+
+                    <!-- TOPIC 03 -->
+
+                    <article class="topic-card topic-card-three">
+                        <div class="topic-card-top">
+                            <span class="topic-number">03</span>
+                            <span class="topic-icon">◉</span>
+                        </div>
+
+                        <div class="topic-visual visual-fill">
+                            <span>FILL</span>
+                        </div>
+
+                        <h3>Transparent Fill</h3>
+
+                        <p>
+                            Learn why the original text color must become
+                            transparent to reveal the gradient.
+                        </p>
+
+                        <code>color: transparent</code>
+                    </article>
+
+                    <!-- TOPIC 04 -->
+
+                    <article class="topic-card topic-card-four">
+                        <div class="topic-card-top">
+                            <span class="topic-number">04</span>
+                            <span class="topic-icon">✳</span>
+                        </div>
+
+                        <div class="topic-visual visual-prefix">
+                            <span>WEB</span>
+                        </div>
+
+                        <h3>Browser Support</h3>
+
+                        <p>
+                            Understand vendor prefixes and how to improve
+                            compatibility across browsers.
+                        </p>
+
+                        <code>-webkit-background-clip</code>
+                    </article>
+                </div>
+            </section>
+
+            <!-- =================================
+                CODE PREVIEW
+            ================================== -->
+
+            <section class="code-section section">
+                <div class="section-index">
+                    <span>03</span>
+                    <span class="index-line"></span>
+                    THE FORMULA
+                </div>
+
+                <div class="code-layout">
+                    <div class="code-copy">
+                        <h2>
+                            Four properties.
+                            <span>One effect.</span>
+                        </h2>
+
+                        <p>
+                            A typical gradient text effect combines a background
+                            gradient, background clipping and transparent text.
+                        </p>
+
+                        <div class="code-note">
+                            <span class="note-icon">i</span>
+                            <p>
+                                The WebKit-prefixed properties provide
+                                compatibility in browsers that require them.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="code-window">
+                        <div class="code-window-header">
+                            <div class="window-dots">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                            </div>
+
+                            <span>gradient-text.css</span>
+
+                            <span class="code-language">CSS</span>
+                        </div>
+
+                        <pre><code><span class="code-selector">.gradient-text</span> {
+
+    <span class="code-property">background-image</span>:
+        <span class="code-value">linear-gradient</span>(
+            <span class="code-number">90deg</span>,
+            <span class="code-color color-violet">#8b5cf6</span>,
+            <span class="code-color color-pink">#ec4899</span>,
+            <span class="code-color color-blue">#22d3ee</span>
+        );
+
+    <span class="code-property">background-clip</span>: <span class="code-value">text</span>;
+    <span class="code-property">-webkit-background-clip</span>: <span class="code-value">text</span>;
+
+    <span class="code-property">color</span>: <span class="code-value">transparent</span>;
+    <span class="code-property">-webkit-text-fill-color</span>: <span class="code-value">transparent</span>;
+
+}</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================================
+                QUIZ INTRO
+            ================================== -->
+
+            <section class="quiz-section section" id="quiz">
+                <div class="quiz-intro" id="quiz-intro">
+                    <div class="section-index">
+                        <span>04</span>
+                        <span class="index-line"></span>
+                        KNOWLEDGE CHECK
+                    </div>
+
+                    <div class="quiz-intro-content">
+                        <div class="quiz-intro-copy">
+                            <span class="quiz-label">
+                                <span class="eyebrow-dot"></span>
+                                YOUR NEXT CHALLENGE
+                            </span>
+
+                            <h2>
+                                Think in
+                                <span class="gradient-heading">gradients.</span>
+                            </h2>
+
+                            <p>
+                                Put your CSS knowledge to the test. Answer
+                                questions, explore explanations and discover how
+                                well you understand gradient typography.
+                            </p>
+
+                            <div class="quiz-stats">
+                                <div>
+                                    <strong>20</strong>
+                                    <span>QUESTIONS</span>
+                                </div>
+
+                                <div>
+                                    <strong>04</strong>
+                                    <span>TOPICS</span>
+                                </div>
+
+                                <div>
+                                    <strong>∞</strong>
+                                    <span>RETRIES</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="button button-primary"
+                                id="start-quiz"
+                                type="button"
+                            >
+                                Begin skill check
+                                <span aria-hidden="true">↗</span>
+                            </button>
+                        </div>
+
+                        <div class="quiz-intro-art">
+                            <div class="quiz-orbit orbit-a"></div>
+                            <div class="quiz-orbit orbit-b"></div>
+
+                            <div class="quiz-art-center">
+                                <span>018</span>
+                                <strong>CSS</strong>
+                                <small>GRADIENT TEXT</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- =================================
+                    QUIZ INTERFACE
+                ================================== -->
+
+                <div class="quiz-interface" id="quiz-interface" hidden>
+                    <!-- QUIZ TOPBAR -->
+
+                    <div class="quiz-topbar">
+                        <div class="quiz-topbar-left">
+                            <span class="quiz-live-dot"></span>
+
+                            <span>SKILL CHECK IN PROGRESS</span>
+                        </div>
+
+                        <div class="quiz-topbar-right">
+                            <span id="question-counter">01 / 20</span>
+                        </div>
+                    </div>
+
+                    <!-- PROGRESS -->
+
+                    <div class="quiz-progress">
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+
+                        <div class="progress-meta">
+                            <span id="progress-text">0% COMPLETED</span>
+                            <span>CSS / 018</span>
+                        </div>
+                    </div>
+
+                    <!-- QUESTION -->
+
+                    <div class="question-layout">
+                        <div class="question-main">
+                            <div class="question-heading">
+                                <span
+                                    class="question-category"
+                                    id="question-category"
+                                >
+                                    CSS FUNDAMENTALS
+                                </span>
+
+                                <span class="question-type" id="question-type">
+                                    SINGLE ANSWER
+                                </span>
+                            </div>
+
+                            <h2 id="question-title">Loading question...</h2>
+
+                            <div
+                                class="question-code"
+                                id="question-code"
+                                hidden
+                            >
+                                <div class="question-code-header">
+                                    <span>CSS EXAMPLE</span>
+                                </div>
+
+                                <pre><code id="question-code-content"></code></pre>
+                            </div>
+
+                            <!-- ANSWERS -->
+
+                            <div class="answers-list" id="answers-list"></div>
+
+                            <!-- FEEDBACK -->
+
+                            <div
+                                class="answer-feedback"
+                                id="answer-feedback"
+                                hidden
+                                aria-live="polite"
+                            >
+                                <div class="feedback-heading">
+                                    <span
+                                        class="feedback-icon"
+                                        id="feedback-icon"
+                                    ></span>
+
+                                    <strong id="feedback-title"></strong>
+                                </div>
+
+                                <p id="feedback-text"></p>
+                            </div>
+
+                            <!-- QUESTION ACTIONS -->
+
+                            <div class="question-actions">
+                                <button
+                                    class="button button-secondary"
+                                    id="next-question"
+                                    type="button"
+                                    disabled
+                                >
+                                    Next question
+                                    <span aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- QUIZ SIDEBAR -->
+
+                        <aside class="quiz-sidebar">
+                            <div class="sidebar-card">
+                                <span class="sidebar-label">
+                                    YOUR PROGRESS
+                                </span>
+
+                                <div class="sidebar-progress-number">
+                                    <strong id="sidebar-percent">0%</strong>
+                                    <span>completed</span>
+                                </div>
+
+                                <div class="sidebar-progress-track">
+                                    <div id="sidebar-progress-fill"></div>
+                                </div>
+
+                                <div class="sidebar-divider"></div>
+
+                                <div class="sidebar-stat">
+                                    <span>Answered</span>
+                                    <strong id="answered-count">0 / 20</strong>
+                                </div>
+
+                                <div class="sidebar-stat">
+                                    <span>Correct</span>
+                                    <strong id="correct-count">0</strong>
+                                </div>
+                            </div>
+
+                            <div class="sidebar-card sidebar-tip">
+                                <span class="tip-symbol">✳</span>
+
+                                <span class="sidebar-label">
+                                    LEARNING TIP
+                                </span>
+
+                                <p>
+                                    Read the explanation after every answer.
+                                    Understanding the reason is more important
+                                    than the score.
+                                </p>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+
+                <!-- =================================
+                    RESULT SCREEN
+                ================================== -->
+
+                <div class="quiz-result" id="quiz-result" hidden>
+                    <div class="result-decoration">
+                        <div class="result-orbit result-orbit-one"></div>
+                        <div class="result-orbit result-orbit-two"></div>
+
+                        <div class="result-score-circle">
+                            <span>YOUR SCORE</span>
+
+                            <strong id="result-score">0%</strong>
+
+                            <small id="result-fraction">0 / 20</small>
+                        </div>
+                    </div>
+
+                    <div class="result-content">
+                        <span class="quiz-label"> CHALLENGE COMPLETED </span>
+
+                        <h2 id="result-title">Keep exploring.</h2>
+
+                        <p id="result-description">
+                            Your CSS journey continues.
+                        </p>
+
+                        <div class="result-stats">
+                            <div>
+                                <strong id="result-correct">0</strong>
+                                <span>CORRECT</span>
+                            </div>
+
+                            <div>
+                                <strong id="result-incorrect">0</strong>
+                                <span>INCORRECT</span>
+                            </div>
+
+                            <div>
+                                <strong id="result-total">20</strong>
+                                <span>TOTAL</span>
+                            </div>
+                        </div>
+
+                        <div class="result-actions">
+                            <button
+                                class="button button-primary"
+                                id="restart-quiz"
+                                type="button"
+                            >
+                                Try again
+                                <span aria-hidden="true">↻</span>
+                            </button>
+
+                            <button
+                                class="button button-secondary"
+                                id="review-answers"
+                                type="button"
+                            >
+                                Review answers
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- =================================
+                    REVIEW SCREEN
+                ================================== -->
+
+                <div class="review-screen" id="review-screen" hidden>
+                    <div class="review-header">
+                        <div>
+                            <span class="quiz-label">YOUR LEARNING REPORT</span>
+                            <h2>Review your answers.</h2>
+                        </div>
+
+                        <button
+                            class="button button-secondary"
+                            id="back-to-results"
+                            type="button"
+                        >
+                            Back to results
+                        </button>
+                    </div>
+
+                    <div class="review-list" id="review-list"></div>
+
+                    <div class="review-footer">
+                        <button
+                            class="button button-primary"
+                            id="review-restart"
+                            type="button"
+                        >
+                            Try again
+                            <span aria-hidden="true">↻</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =================================
+                FOOTER
+            ================================== -->
+
+            <footer class="site-footer">
+                <a href="#top" class="footer-brand">
+                    <span class="brand-mark">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    SPECTRA
+                </a>
+
+                <p>A small step toward better frontend skills.</p>
+
+                <div class="footer-right">
+                    <span>SKILL CHECK 018</span>
+                    <span>© <span id="current-year"></span></span>
+                </div>
+            </footer>
+        </main>
+
+        <!-- JAVASCRIPT -->
+
+        <script src="./assets/js/main.js" defer></script>
+    </body>
 </html>
